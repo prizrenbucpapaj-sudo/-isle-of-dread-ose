@@ -1,0 +1,30 @@
+{
+  "id": "isle-of-dread-ose",
+  "title": "The Isle of Dread – OSE Compendium",
+  "description": "Monsters and NPCs from Original Adventures Reincarnated #2: The Isle of Dread, formatted for Old-School Essentials in Foundry VTT.",
+  "version": "1.0.0",
+  "compatibility": {
+    "minimum": "11",
+    "verified": "12"
+  },
+  "authors": [{ "name": "Cook & Moldvay / OAR2 conversion" }],
+  "packs": [
+    {
+      "name": "iod-monsters",
+      "label": "Isle of Dread – Monsters",
+      "path": "packs/monsters.db",
+      "type": "Actor",
+      "system": "ose"
+    },
+    {
+      "name": "iod-characters",
+      "label": "Isle of Dread – NPCs & Characters",
+      "path": "packs/characters.db",
+      "type": "Actor",
+      "system": "ose"
+    }
+  ],
+  "manifest": "https://raw.githubusercontent.com/prizrenbucpapaj-sudo/isle-of-dread-ose/main/module.json",
+  "download": "https://github.com/prizrenbucpapaj-sudo/isle-of-dread-ose/archive/refs/heads/main.zip",
+  "url": "https://github.com/prizrenbucpapaj-sudo/isle-of-dread-ose"
+}
