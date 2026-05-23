@@ -1,13 +1,10 @@
 {
   "id": "isle-of-dread-ose",
   "title": "The Isle of Dread – OSE Compendium",
-  "description": "Monsters and NPCs from Original Adventures Reincarnated #2: The Isle of Dread, formatted for Old-School Essentials in Foundry VTT.",
-  "version": "1.0.0",
-  "compatibility": {
-    "minimum": "11",
-    "verified": "12"
-  },
-  "authors": [{ "name": "Cook & Moldvay / OAR2 conversion" }],
+  "description": "Monsters and NPCs from Original Adventures Reincarnated #2: The Isle of Dread, formatted for Old-School Essentials in Foundry VTT. Weapons, armor, abilities and spells are embedded as proper items on each sheet.",
+  "version": "2.0.0",
+  "compatibility": { "minimum": "11", "verified": "12" },
+  "authors": [{ "name": "Cook & Moldvay / OAR2 Foundry conversion" }],
   "packs": [
     {
       "name": "iod-monsters",
